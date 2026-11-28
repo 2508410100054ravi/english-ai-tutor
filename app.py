@@ -56,7 +56,7 @@ else:
 
     with st.spinner("Tutor is typing..."):
       try:
-        response = requests.post(url, headers=headers, json=data, timeout=20)
+        response = requests.post(url, headers=headers, json=data, timeout=60)
         if response.status_code == 200:
           ai_reply = response.json()["choices"][0]["message"]["content"]
           st.session_state.messages.append(
