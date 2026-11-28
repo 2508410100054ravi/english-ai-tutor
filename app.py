@@ -49,7 +49,7 @@ else:
       st.write(prompt)
 
     data = {
-        "model": "gemini-2.5-flash",
+        "model": "gemini-3.8-flash",
         "messages": st.session_state.messages,
         "temperature": 0.7,
     }
